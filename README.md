@@ -126,7 +126,7 @@
 
 ### ⚡ Más allá del código
 
-* 🏎️ Competidor y apasionado del **Simracing** (carreras de resistencia GT3) y el automovilismo.
+* 🏎️ Competidor y apasionado del **Simracing** (carreras de resistencia GT3) y el automovilismo | [<img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" width="14" alt="Instagram"> @bot_2060](https://www.instagram.com/bot_2060/)
 * 🐕 Animal Lover.
 * [<img src="https://companieslogo.com/img/orig/SPOT-c85b9454.png" alt="Spotify" width="15">](https://open.spotify.com/user/dsrs06?si=aba823a947fe499) Música para programar: [Electrónica (House)](https://open.spotify.com/playlist/2F8rRY6ahDzXYGq4y0DOIE?si=832c071c79af439e) | Reggaeton | Un poco de todo.
 * [<img src="https://millonarios.com.co/wp-content/uploads/2024/08/logo2.png" width="16">](https://millonarios.com.co/) Hincha de Millonarios FC.
